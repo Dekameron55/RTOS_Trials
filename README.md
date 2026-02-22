@@ -1,6 +1,6 @@
-# FreeRTOS Sandbox Examples
+# RTOS Sandbox Examples
 
-This repository contains a collection of FreeRTOS examples demonstrating various Inter-Process Communication (IPC), synchronization mechanisms, and architectural patterns. The examples progress from basic signaling to complex state machine simulations. Examples showcases different conceptual design patterns and potential drawbacks and tradeoffs.
+This repository contains a collection of developed FreeRTOS trial examples demonstrating various Inter-Process Communication (IPC), synchronization mechanisms, and architectural patterns. The examples progress from basic signaling to complex state machine simulations. Examples showcases different conceptual design patterns and potential drawbacks and tradeoffs.
 
 
 
